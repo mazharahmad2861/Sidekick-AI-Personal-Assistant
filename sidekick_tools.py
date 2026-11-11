@@ -51,7 +51,7 @@ load_dotenv(override=True)
 # ============================================================
 
 wikipedia.set_user_agent(
-    "agentic-track-course (https://edwarddonner.com)"
+    "SideKick"
 )
 
 
