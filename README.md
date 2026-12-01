@@ -1073,7 +1073,7 @@ This example demonstrates how reasoning, planning, browser automation, filesyste
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/mazharahmad2861/Sidekick-AI-Personal-Assistant
 
 cd sidekick
 ```
